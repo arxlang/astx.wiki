@@ -65,7 +65,7 @@ tutorials for that.
   - Object-oriented programming (OOP)
   - AST (basic knowledge)
 - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara
+- Potential Mentor(s): Ivan Ogasawara, Anavelyz Perez
 
 ### References
 
@@ -145,7 +145,7 @@ notebooks with Graphviz.
     - Object-oriented programming (OOP)
     - AST (basic knowledge)
 - Expected Time: 350 hours
-- Potential Mentor(s): Ivan Ogasawara
+- Potential Mentor(s): Ivan Ogasawara, Anavelyz Perez
 
 ### References
 
