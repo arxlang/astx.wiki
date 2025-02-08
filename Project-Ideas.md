@@ -4,7 +4,7 @@
 * **License**: [BSD 3 Clause](https://github.com/arxlang/astx/blob/main/LICENSE)
 * **Code of Conduct**: [Code of Conduct](https://github.com/arxlang/astx/blob/main/CODE_OF_CONDUCT.md)
 
-## Project Idea 001: Transpiler from ASTx to Python AST
+## Project Idea 1: Transpiler from ASTx to Python AST
 
 ### Abstract
 
