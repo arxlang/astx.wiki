@@ -46,7 +46,7 @@ This project aims to develop a **transpiler from ASTx to Python's built-in AST**
 
 - **Duration:** 350 hours
 - **Complexity:** Medium
-- **Potential Mentor(s):** Ivan Ogasawara, Ana Krelling
+- **Potential Mentor(s):** Ivan Ogasawara, Ana Krelling, Devansh Parmar
 
 ### References
 
